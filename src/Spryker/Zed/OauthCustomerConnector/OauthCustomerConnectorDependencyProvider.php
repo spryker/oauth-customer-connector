@@ -85,6 +85,8 @@ class OauthCustomerConnectorDependencyProvider extends AbstractBundleDependencyP
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\OauthCustomerConnectorExtension\Dependency\Plugin\OauthCustomerIdentifierExpanderPluginInterface>
      */
     protected function getOauthCustomerIdentifierExpanderPlugins(): array
