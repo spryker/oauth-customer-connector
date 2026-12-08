@@ -24,6 +24,7 @@
         <property name="userIdentifier" type="string"/>
         <property name="grantType" type="string"/>
         <property name="customerReference" type="string"/>
+        <property name="resourceOwner" type="ResourceOwner"/>
     </transfer>
 
     <transfer name="OauthClient">
@@ -52,6 +53,26 @@
     <transfer name="CustomerCriteria">
         <property name="customerReference" type="string"/>
         <property name="withExpanders" type="bool"/>
+    </transfer>
+
+    <transfer name="ResourceOwner">
+        <property name="id" type="string"/>
+        <property name="provider" type="string"/>
+        <property name="email" type="string"/>
+    </transfer>
+
+    <transfer name="OauthCustomerResolveRequest" strict="true">
+        <property name="resourceOwner" type="ResourceOwner"/>
+    </transfer>
+
+    <transfer name="OauthCustomerResolveResponse" strict="true">
+        <property name="customer" type="Customer"/>
+        <property name="isSuccessful" type="bool"/>
+        <property name="messages" type="Message[]" singular="message"/>
+    </transfer>
+
+    <transfer name="Message">
+        <property name="value" type="string"/>
     </transfer>
 
 </transfers>

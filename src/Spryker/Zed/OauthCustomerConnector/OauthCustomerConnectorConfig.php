@@ -35,6 +35,16 @@ class OauthCustomerConnectorConfig extends AbstractBundleConfig
     public const GRANT_TYPE_CUSTOMER_IMPERSONATION = 'customer_impersonation';
 
     /**
+     * Specification:
+     * - Grant type that issues a customer token for an authorization code of an external identity provider.
+     *
+     * @api
+     *
+     * @uses \Spryker\Zed\Oauth\OauthConfig::GRANT_TYPE_IDENTITY_PROVIDER
+     */
+    public const string GRANT_TYPE_IDENTITY_PROVIDER = 'identity_provider';
+
+    /**
      * @api
      *
      * @deprecated Will be removed in the next major.

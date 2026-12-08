@@ -10,6 +10,8 @@ namespace Spryker\Zed\OauthCustomerConnector\Dependency\Facade;
 use Generated\Shared\Transfer\CustomerCriteriaTransfer;
 use Generated\Shared\Transfer\CustomerResponseTransfer;
 use Generated\Shared\Transfer\CustomerTransfer;
+use Generated\Shared\Transfer\OauthCustomerResolveRequestTransfer;
+use Generated\Shared\Transfer\OauthCustomerResolveResponseTransfer;
 
 class OauthCustomerConnectorToCustomerFacadeBridge implements OauthCustomerConnectorToCustomerFacadeInterface
 {
@@ -39,5 +41,10 @@ class OauthCustomerConnectorToCustomerFacadeBridge implements OauthCustomerConne
     public function getCustomerByCriteria(CustomerCriteriaTransfer $customerCriteriaTransfer): CustomerResponseTransfer
     {
         return $this->customerFacade->getCustomerByCriteria($customerCriteriaTransfer);
+    }
+
+    public function resolveCustomer(OauthCustomerResolveRequestTransfer $oauthCustomerResolveRequestTransfer): OauthCustomerResolveResponseTransfer
+    {
+        return $this->customerFacade->resolveCustomer($oauthCustomerResolveRequestTransfer);
     }
 }

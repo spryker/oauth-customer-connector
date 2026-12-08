@@ -14,4 +14,6 @@ interface CustomerProviderInterface
     public function getCustomerOauthUser(OauthUserTransfer $oauthUserTransfer): OauthUserTransfer;
 
     public function getCustomerImpersonationOauthUser(OauthUserTransfer $oauthUserTransfer): OauthUserTransfer;
+
+    public function getCustomerIdentityProviderOauthUser(OauthUserTransfer $oauthUserTransfer): OauthUserTransfer;
 }
