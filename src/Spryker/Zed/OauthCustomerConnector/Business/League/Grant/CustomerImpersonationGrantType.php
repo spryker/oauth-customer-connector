@@ -17,17 +17,15 @@ use Psr\Http\Message\ServerRequestInterface;
 use Spryker\Zed\Oauth\Business\Model\League\Grant\GrantTypeInterface;
 use Spryker\Zed\OauthCustomerConnector\OauthCustomerConnectorConfig;
 
+/**
+ * @property \Spryker\Zed\Oauth\Business\Model\League\Repositories\UserRepositoryInterface $userRepository
+ */
 class CustomerImpersonationGrantType extends AbstractGrant implements GrantTypeInterface
 {
     /**
      * @var string
      */
     protected const REQUEST_PARAMETER_CUSTOMER_REFERENCE = 'customer_reference';
-
-    /**
-     * @var \Spryker\Zed\Oauth\Business\Model\League\Repositories\UserRepositoryInterface
-     */
-    protected $userRepository;
 
     public function respondToAccessTokenRequest(
         ServerRequestInterface $request,
